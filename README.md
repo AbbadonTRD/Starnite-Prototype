@@ -1,47 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<a href="https://more-usability-200568.framer.app/"><img src=".github/assets/banner.webp" alt="Starnite, an all-in-one platform for marketing agencies" width="100%"></a>
 
-## Getting Started
+<p align="center">
+  <a href="https://more-usability-200568.framer.app/"><b>Landing page</b></a> &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+  <a href="#what-is-inside">What is inside</a> &nbsp;·&nbsp;
+  <a href="#run-it-locally">Run it locally</a>
+</p>
 
-First, run the development server:
+<br>
+
+Starnite is the software side of lt&m: one place for a marketing agency to run its clients, funnels, pipelines, conversations and payments. This repository is the prototype. It brings several SaaS builds together in one Next.js app, so each part of the product could be tried before it was designed as a whole.
+
+The landing page in the screenshots is the current design, built in Framer. The product itself is not public.
+
+<br>
+
+## Screenshots
+
+<img src=".github/assets/screens.webp" alt="The Starnite landing page on a desktop browser and on a phone" width="100%">
+
+<br>
+
+## What is inside
+
+| Area | Route | What it does |
+| --- | --- | --- |
+| Agency platform | <code>/plura</code>, <code>/agency</code> | Agencies, sub-accounts for clients, funnels, pipelines and media |
+| Automation | <code>/fuzzie</code> | A visual editor for workflows that connect outside tools |
+| Workspace | <code>/cypress</code> | Shared workspaces with folders and documents |
+| AI assistant | <code>/(corina)</code> | Chat, appointments and email marketing for a business |
+| Billing | across the app | Stripe subscriptions and one-time payments |
+
+<br>
+
+## Built with
+
+<table>
+  <tr><td><sub>FRAMEWORK</sub></td><td>Next.js (App Router), React, TypeScript</td></tr>
+  <tr><td><sub>AUTH</sub></td><td>Clerk</td></tr>
+  <tr><td><sub>DATA</sub></td><td>Prisma with PostgreSQL, Supabase</td></tr>
+  <tr><td><sub>PAYMENTS</sub></td><td>Stripe and Stripe Connect</td></tr>
+  <tr><td><sub>UPLOADS</sub></td><td>UploadThing, Uploadcare</td></tr>
+  <tr><td><sub>UI</sub></td><td>Tailwind CSS, shadcn/ui, Tremor charts</td></tr>
+</table>
+
+<br>
+
+## Run it locally
 
 ```bash
+git clone https://github.com/AbbadonTRD/Starnite-Prototype.git
+cd Starnite-Prototype
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-## NAVLINKS:
-```bash
-Subaccount Viewpage; http://localhost:3000/plura/subaccount/1
 
-Agency Viewpage; http://localhost:3000/plura/agency/1
+The app needs your own keys for Clerk, Stripe, the database and the upload services in `.env.local`. Then open `http://localhost:3000`.
 
-Zapier Like Automation; https://localhost:3000/fuzzie/dashboard 
+<br>
 
-Notion Like Notes; https://localhost:3000/cypress/dashboard
-
-AI ChatBot for sales and Appointments; https://localhost:3000/dashboard
-```
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<sub>Designed and built by <a href="https://github.com/AbbadonTRD">Tiago Cevallos</a> at lt&m in Switzerland.</sub>
