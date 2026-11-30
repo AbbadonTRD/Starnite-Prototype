@@ -28,7 +28,7 @@ const useDummyDataRealtime = () => {
       };
 
       if (eventType === "INSERT") {
-        console.log("🟢 Simulating INSERT event");
+        console.log("Simulating INSERT event");
         if (
           !state.workspaces
             // eslint-disable-next-line @typescript-eslint/ban-ts-comment
@@ -51,7 +51,7 @@ const useDummyDataRealtime = () => {
           });
         }
       } else if (eventType === "DELETE") {
-        console.log("🔴 Simulating DELETE event");
+        console.log("Simulating DELETE event");
         let workspaceId = "";
         let folderId = "";
         // eslint-disable-next-line @typescript-eslint/ban-ts-comment
@@ -79,7 +79,7 @@ const useDummyDataRealtime = () => {
           });
         }
       } else if (eventType === "UPDATE") {
-        console.log("🔵 Simulating UPDATE event");
+        console.log("Simulating UPDATE event");
         const { folderId, workspaceId } = dummyFile;
         // eslint-disable-next-line @typescript-eslint/ban-ts-comment
         //@ts-expect-error

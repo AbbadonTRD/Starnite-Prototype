@@ -275,7 +275,7 @@ const Dropdown: React.FC<DropdownProps> = ({
       createdAt: new Date().toISOString(),
       inTrash: null,
       title: "Untitled",
-      iconId: "📄",
+      iconId: "",
       id: v4(),
       workspaceId,
       bannerUrl: "",

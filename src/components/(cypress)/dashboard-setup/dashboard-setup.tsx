@@ -50,7 +50,7 @@ const DashboardSetup: React.FC<DashboardSetupProps> = ({
   // eslint-disable-next-line @typescript-eslint/ban-ts-comment
   //@ts-expect-error
   const { dispatch } = useAppState();
-  const [selectedEmoji, setSelectedEmoji] = useState("💼");
+  const [selectedEmoji, setSelectedEmoji] = useState("");
   const {
     register,
     handleSubmit,

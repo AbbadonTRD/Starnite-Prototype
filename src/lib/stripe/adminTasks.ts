@@ -123,12 +123,12 @@ export const manageSubscriptionStatusChange = async (
     const customerData = await db.query.customers.findFirst({
       where: (c, { eq }) => eq(c.stripeCustomerId, customerId),
     });
-    if (!customerData) throw new Error('🔴Cannot find the customer');
+    if (!customerData) throw new Error('Cannot find the customer');
     const { id: uuid } = customerData;
     const subscription = await stripe.subscriptions.retrieve(subscriptionId, {
       expand: ['default_payment_method'],
     });
-    console.log('🟢UPDATED to  ',subscription.status);
+    console.log('UPDATED to  ',subscription.status);
 
     const subscriptionData: Subscription = {
       id: subscription.id,

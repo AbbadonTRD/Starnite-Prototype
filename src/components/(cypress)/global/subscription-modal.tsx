@@ -89,7 +89,7 @@ const SubscriptionModal: React.FC<SubscriptionModalProps> = ({ products }) => {
                         onClick={() => onClickContinue(price)}
                         disabled={isLoading}
                       >
-                        {isLoading ? <Loader /> : 'Upgrade ✨'}
+                        {isLoading ? <Loader /> : 'Upgrade'}
                       </Button>
                     </React.Fragment>
                   ))}

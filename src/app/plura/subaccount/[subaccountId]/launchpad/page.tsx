@@ -64,7 +64,7 @@
 //         })
 //         connectedStripeAccount = true
 //       } catch (error) {
-//         console.log('🔴 Could not connect stripe account', error)
+//         console.log('Could not connect stripe account', error)
 //       }
 //     }
 //   }

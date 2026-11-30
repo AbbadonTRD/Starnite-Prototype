@@ -46,7 +46,7 @@ const WorkspaceCreator = () => {
       const newWorkspace: workspace = {
         data: null,
         createdAt: new Date().toISOString(),
-        iconId: "💼",
+        iconId: "",
         id: uuid,
         inTrash: "",
         title,

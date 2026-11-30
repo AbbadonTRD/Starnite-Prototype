@@ -122,7 +122,7 @@ export const useChatBot = () => {
         ])
       }
 
-      console.log('🟡 RESPONSE FROM UC', uploaded.uuid)
+      console.log('RESPONSE FROM UC', uploaded.uuid)
       setOnAiTyping(true)
       const response = await onAiChatBotAssistant(
         currentBotId!,
@@ -214,7 +214,7 @@ export const useRealTime = (
   useEffect(() => {
     pusherClient.subscribe(chatRoom)
     pusherClient.bind('realtime-mode', (data: any) => {
-      console.log('✅', data)
+      console.log('', data)
       if (counterRef.current !== 1) {
         setChats((prev: any) => [
           ...prev,
